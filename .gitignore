@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env
+
+# RAG & Data (keep the folder structure, but ignore persistence files)
+data/faiss_index/
+data/generated_reports/
+data/uploads/
+data/workspaces/
+
+# IDEs
+.vscode/
+.idea/
+.codex/
+
+# OS
+.DS_Store
+Thumbs.db
